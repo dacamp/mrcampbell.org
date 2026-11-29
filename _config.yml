@@ -1,0 +1,7 @@
+# GitHub Pages: keep repository docs and working files out of the published site.
+exclude:
+  - CLAUDE.md
+  - AGENTS.md
+  - README.md
+  - IMAGE_PROMPTS.md
+  - .claude
