@@ -262,6 +262,10 @@ footer { background: var(--surface); color: var(--ink); border-top: 1px solid va
 .copyright { margin-top: 2rem; font-family: var(--mono); font-size: .75rem; color: var(--ink-subtle); }
 
 /* ---------- 404 ---------- */
-.notfound { min-height: 70vh; display: flex; align-items: center; }
-.notfound .code { font-family: var(--serif); font-weight: 300; font-size: clamp(6rem, 18vw, 12rem); line-height: .85; letter-spacing: -.03em; color: var(--coral-ink); }
-.notfound h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; margin: 1rem 0 1.5rem; }
+.notfound { min-height: 70vh; display: flex; align-items: center; padding: 4rem 0 6rem; }
+.notfound .wrap { width: 100%; text-align: center; }
+.notfound .lead { margin-left: auto; margin-right: auto; }
+.notfound .code { font-family: var(--mono); font-size: clamp(.8125rem, 1.6vw, 1rem); line-height: 1.5; color: var(--ink-subtle); }
+.notfound .code .path { color: var(--coral-ink); }
+.notfound .dot { display: inline-block; width: .16em; height: .16em; margin-left: .06em; background: var(--coral); color: transparent; overflow: hidden; vertical-align: baseline; }
+.notfound h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; margin: .5rem 0 1.5rem; }
