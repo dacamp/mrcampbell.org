@@ -263,4 +263,5 @@ footer { background: var(--surface); color: var(--ink); border-top: 1px solid va
 
 /* ---------- 404 ---------- */
 .notfound { min-height: 70vh; display: flex; align-items: center; }
+.notfound .code { font-family: var(--serif); font-weight: 300; font-size: clamp(6rem, 18vw, 12rem); line-height: .85; letter-spacing: -.03em; color: var(--coral-ink); }
 .notfound h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; margin: 1rem 0 1.5rem; }
